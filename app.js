@@ -30,11 +30,7 @@
   const item = (c) => (c.logo
     ? `<li class="logo" title="${esc(c.name)}"><img src="${esc(c.logo)}" alt="${esc(c.name)}" loading="lazy" /></li>`
     : `<li class="name">${esc(c.name)}</li>`);
-  const half = Math.ceil(C.clients.length / 2);
-  const rows = [C.clients.slice(0, half), C.clients.slice(half)].filter((r) => r.length);
-  $('marquee').innerHTML = rows
-    .map((r, i) => `<ul class="track ${i % 2 ? 'rev' : ''}">${[...r, ...r].map(item).join('')}</ul>`)
-    .join('');
+  $('marquee').innerHTML = `<ul class="logo-wall">${C.clients.map(item).join('')}</ul>`;
   if (!C.clients.length) $('clients').hidden = true;
 
   // Values, steps

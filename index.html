@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simply Veggie · Farm-fresh produce for professional kitchens</title>
+  <meta name="description" content="Simply Veggie is a B2B agri-tech startup delivering fresh vegetables and fruits to restaurants, cafes, hotels and food-processing units." />
+  <meta name="theme-color" content="#f4f8f2" />
+  <link rel="icon" type="image/png" href="assets/simply-veggie-mark.png" />
+  <link rel="apple-touch-icon" href="assets/simply-veggie-mark.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i></div>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="Simply Veggie home">
+      <img src="assets/simply-veggie-mark.png" alt="" width="36" height="36" />
+      <span>SIMPLY <b>VEGGIE</b></span>
+    </a>
+    <nav class="links" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#clients">Clients</a>
+      <a href="#why">Why us</a>
+      <a href="#team" data-optional="team">Team</a>
+      <a href="#partners" data-optional="partners">Partners</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-primary js-order" href="https://order.sveggie.co.in">Order <span aria-hidden="true">→</span></a>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero wrap">
+      <div class="hero-copy reveal">
+        <p class="eyebrow" id="heroEyebrow"></p>
+        <h1 id="heroTitle"></h1>
+        <p class="lead" id="heroText"></p>
+        <div class="cta">
+          <a class="btn btn-primary btn-lg js-order" href="https://order.sveggie.co.in">Order now <span aria-hidden="true">→</span></a>
+          <a class="btn btn-glass btn-lg" href="#about">Our story</a>
+        </div>
+      </div>
+      <div class="hero-stage reveal" aria-hidden="true">
+        <div class="glass stage">
+          <div class="tiles" id="tiles"></div>
+        </div>
+        <div class="glass chip chip-a" id="chipA"></div>
+        <div class="glass chip chip-b" id="chipB"></div>
+      </div>
+    </section>
+
+    <!-- Numbers -->
+    <section class="wrap stats-wrap" aria-label="Simply Veggie in numbers">
+      <div class="glass stats reveal" id="stats"></div>
+    </section>
+
+    <!-- Clients -->
+    <section class="clients" id="clients" aria-labelledby="clientsTitle">
+      <div class="wrap">
+        <p class="eyebrow center" id="clientsTitle">Trusted by restaurants, cafes and kitchens</p>
+      </div>
+      <div class="marquee" id="marquee"></div>
+    </section>
+
+    <!-- Why us -->
+    <section class="wrap section" id="why">
+      <div class="head reveal">
+        <p class="eyebrow">Why Simply Veggie</p>
+        <h2>Everything a kitchen needs from its produce partner.</h2>
+      </div>
+      <div class="grid4" id="values"></div>
+    </section>
+
+    <!-- How it works -->
+    <section class="wrap section" id="how">
+      <div class="head reveal">
+        <p class="eyebrow">How it works</p>
+        <h2>From order to kitchen in three steps.</h2>
+      </div>
+      <ol class="steps" id="steps"></ol>
+    </section>
+
+    <!-- About -->
+    <section class="wrap section" id="about">
+      <div class="glass about reveal">
+        <div>
+          <p class="eyebrow">About us</p>
+          <h2 id="aboutTitle"></h2>
+        </div>
+        <div class="about-text" id="aboutText"></div>
+      </div>
+    </section>
+
+    <!-- Team (shown only when filled in content.js) -->
+    <section class="wrap section" id="team" hidden>
+      <div class="head reveal"><p class="eyebrow">Our team</p><h2>The people behind your produce.</h2></div>
+      <div class="grid4" id="teamGrid"></div>
+    </section>
+
+    <!-- Partners (shown only when filled in content.js) -->
+    <section class="wrap section" id="partners" hidden>
+      <div class="head reveal"><p class="eyebrow">Partnerships</p><h2>Growing together.</h2></div>
+      <div class="grid3" id="partnersGrid"></div>
+    </section>
+
+    <!-- Order call-out -->
+    <section class="wrap section">
+      <div class="cta-card reveal">
+        <h2 id="orderTitle"></h2>
+        <p id="orderText"></p>
+        <a class="btn btn-light btn-lg js-order" href="https://order.sveggie.co.in">Order now <span aria-hidden="true">→</span></a>
+        <div class="stores" id="stores"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="wrap section" id="contact">
+      <div class="head reveal"><p class="eyebrow">Contact</p><h2>Talk to us.</h2></div>
+      <div class="grid3" id="contactGrid"></div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <div class="foot-brand">
+      <img src="assets/simply-veggie-mark.png" alt="" width="28" height="28" />
+      <span id="footLegal"></span>
+    </div>
+    <nav class="foot-links" id="footLinks" aria-label="Legal"></nav>
+  </footer>
+
+  <script src="env.js" onerror="void 0"></script>
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

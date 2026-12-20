@@ -19,7 +19,10 @@
   <header class="nav" id="nav">
     <a class="brand" href="#top" aria-label="Simply Veggie home">
       <img src="assets/simply-veggie-mark.png" alt="" width="36" height="36" />
-      <span>SIMPLY <b>VEGGIE</b></span>
+      <span class="brand-text">
+        <span>SIMPLY <b>VEGGIE</b></span>
+        <small id="tagline"></small>
+      </span>
     </a>
     <nav class="links" aria-label="Sections">
       <a href="#about">About</a>
@@ -113,7 +116,6 @@
         <h2 id="orderTitle"></h2>
         <p id="orderText"></p>
         <a class="btn btn-light btn-lg js-order" href="https://order.sveggie.co.in">Order now <span aria-hidden="true">→</span></a>
-        <div class="stores" id="stores"></div>
       </div>
     </section>
 
@@ -125,11 +127,27 @@
   </main>
 
   <footer class="footer wrap">
-    <div class="foot-brand">
-      <img src="assets/simply-veggie-mark.png" alt="" width="28" height="28" />
-      <span id="footLegal"></span>
+    <div class="glass foot-card">
+      <div class="foot-cols">
+        <div class="foot-col" id="footApp">
+          <h4>Explore our app</h4>
+          <div class="stores" id="stores"></div>
+          <a class="foot-mini" id="pickerLink" hidden>Delivery partner app (Android)</a>
+        </div>
+        <div class="foot-col">
+          <h4>Information</h4>
+          <nav id="footInfo" aria-label="Information"></nav>
+        </div>
+        <div class="foot-col">
+          <h4>Connect with us</h4>
+          <nav id="footContact" aria-label="Contact"></nav>
+        </div>
+        <div class="foot-brand">
+          <img src="assets/simply-veggie-logo.png" alt="Simply Veggie" />
+        </div>
+      </div>
+      <div class="foot-bottom"><span id="footLegal"></span></div>
     </div>
-    <nav class="foot-links" id="footLinks" aria-label="Legal"></nav>
   </footer>
 
   <script src="env.js" onerror="void 0"></script>

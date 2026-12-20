@@ -9,6 +9,7 @@ window.SV_CONTENT = {
   },
 
   company: 'Simply Veggie',
+  tagline: 'Your kitchen partner',
   legalName: 'Future Veggies India Private Limited',
   founded: '2024',
 
@@ -101,8 +102,13 @@ window.SV_CONTENT = {
   // { name, logo: 'assets/partners/file.png', text: 'what the partnership is' }
   partners: [],
 
-  // App store links. Leave empty to hide the section.
-  app: { android: '', ios: '' },
+  // Customer app store links (shown in the footer). Leave one empty to hide that badge.
+  // picker = the delivery partner app, shown as a small text link.
+  app: {
+    android: 'https://play.google.com/store/apps/details?id=com.simplyveggie.customer_app',
+    ios: '',
+    pickerAndroid: 'https://play.google.com/store/apps/details?id=com.simplyveggies.picker',
+  },
 
   contact: {
     phone: '7204343686',

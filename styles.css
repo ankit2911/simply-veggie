@@ -217,8 +217,7 @@ a.card { display: block; }
 .foot-col h4 { margin: 0 0 14px; font-size: 14px; font-weight: 600; color: var(--ink, #0d1f14); }
 .foot-col nav { display: flex; flex-direction: column; gap: 9px; }
 .foot-col a, .foot-col span { color: var(--muted); font-size: 14px; overflow-wrap: anywhere; }
-.foot-col nav a:hover, .foot-mini:hover { color: var(--green); }
-.foot-mini { display: inline-block; margin-top: 12px; font-size: 13px; text-decoration: underline; text-underline-offset: 3px; color: var(--muted); }
+.foot-col nav a:hover { color: var(--green); }
 .stores { display: flex; flex-wrap: wrap; gap: 10px; }
 .badge { display: inline-flex; align-items: center; gap: 9px; padding: 7px 14px 7px 11px; background: #0b0b0b; color: #fff; border: 1px solid #8a8a8a; border-radius: 11px; transition: transform .2s ease, box-shadow .2s ease; }
 .badge:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(0, 0, 0, .25); }

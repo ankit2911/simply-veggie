@@ -103,11 +103,9 @@ window.SV_CONTENT = {
   partners: [],
 
   // Customer app store links (shown in the footer). Leave one empty to hide that badge.
-  // picker = the delivery partner app, shown as a small text link.
   app: {
     android: 'https://play.google.com/store/apps/details?id=com.simplyveggie.customer_app',
-    ios: '',
-    pickerAndroid: 'https://play.google.com/store/apps/details?id=com.simplyveggies.picker',
+    ios: 'https://apps.apple.com/in/app/simply-veggie/id6832574030',
   },
 
   contact: {
